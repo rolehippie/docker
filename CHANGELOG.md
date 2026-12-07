@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.9.0](https://github.com/rolehippie/docker/compare/v3.8.0...v3.9.0) (2026-12-07)
+
+* automated release update [skip ci] ([ab1d6ca](https://github.com/rolehippie/docker/commit/ab1d6ca227fba4d8ac8bb4ff34ea164c16bb2fdc))
+* automated release update [skip ci] ([cd43959](https://github.com/rolehippie/docker/commit/cd43959645a65376dec07449d9495268bbb977d8))
+* automated release update [skip ci] ([a3aed41](https://github.com/rolehippie/docker/commit/a3aed41d04a78312ae0f943c7f23c9a44aff4698))
+* automated release update [skip ci] ([14d23cb](https://github.com/rolehippie/docker/commit/14d23cb64e3d09da5fd57c4141ffddd1254d4907))
+
+### Features
+
+* extend arch detection list to all available values ([06c321a](https://github.com/rolehippie/docker/commit/06c321a2655b6712a7b206fb14b500981e335523))
+
 ## [3.8.0](https://github.com/rolehippie/docker/compare/v3.7.0...v3.8.0) (2026-11-09)
 
 ### Features
